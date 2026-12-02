@@ -1,0 +1,1 @@
+apt-mark showmanual | sort -u > apt-pkgs.txt

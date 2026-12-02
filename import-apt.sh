@@ -1,0 +1,1 @@
+xargs -r sudo apt intall -y <  apt-pkgs.txt
